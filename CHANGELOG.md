@@ -1,4 +1,6 @@
-# v0.2.0 development preview
+# v0.2.0
+
+Browse devices, wired and wireless clients, signal strength, throughput and PoE readings.
 
 Requires WristLab Gateway v2. Adds deeper browsing, service summaries, favourites, diagnostics and charts on supported metrics. Management requires explicit grants.
 
